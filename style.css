@@ -1,0 +1,560 @@
+/* ==============================
+   EXPLORE SCOTLAND
+   Vintage Scottish Heritage Theme
+================================= */
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4efe2;
+    color: #34352c;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+header {
+    background-color: #1d342b;
+    color: #f4efe2;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #ae8f57;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #d8c49b;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: #f4efe2;
+    font-size: 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d8bd84;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    background:
+        linear-gradient(
+            rgba(15, 34, 27, 0.70),
+            rgba(15, 34, 27, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: #f4efe2;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.subtitle {
+    color: #ae8f57;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+    color: #f4efe2;
+}
+
+.hero-content > p:not(.subtitle) {
+    font-size: 16px;
+    max-width: 570px;
+    color: #e8e0cf;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ae8f57;
+    color: #1d342b;
+    padding: 13px 28px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border: 1px solid #ae8f57;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #f4efe2;
+}
+
+/* COMMON SECTION STYLING */
+
+.section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 43px;
+    color: #1d342b;
+    margin-bottom: 12px;
+}
+
+.section-heading .subtitle {
+    margin-bottom: 8px;
+}
+
+.line {
+    width: 75px;
+    height: 2px;
+    background-color: #ae8f57;
+    margin: 15px auto;
+}
+
+.section-description {
+    color: #77705f;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: #f4efe2;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border: 7px solid #e8e0cf;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    font-size: 32px;
+    color: #1d342b;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #696658;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* DESTINATIONS AND CASTLES */
+
+.destinations {
+    background-color: #e8e0cf;
+}
+
+.castles {
+    background-color: #f4efe2;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.card {
+    background-color: #fffdf7;
+    overflow: hidden;
+    border: 1px solid #d8cbb1;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(29, 52, 43, 0.13);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    color: #1d342b;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #696658;
+    font-size: 13px;
+}
+
+/* CULTURE SECTION */
+
+.culture {
+    background-color: #1d342b;
+}
+
+.culture .section-heading h2 {
+    color: #f4efe2;
+}
+
+.culture .section-description {
+    color: #d0c6b2;
+}
+
+.culture-card {
+    background-color: #263f34;
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid #ae8f57;
+    transition: 0.3s;
+}
+
+.culture-card:hover {
+    background-color: #304c3e;
+    transform: translateY(-6px);
+}
+
+.culture-icon {
+    font-size: 38px;
+    color: #d8bd84;
+    margin-bottom: 15px;
+}
+
+.culture-card h3 {
+    font-size: 25px;
+    color: #e8d5aa;
+    margin-bottom: 12px;
+}
+
+.culture-card p {
+    font-size: 13px;
+    color: #e8e0cf;
+}
+
+/* GALLERY SECTION */
+
+.gallery {
+    background-color: #e8e0cf;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery-item {
+    height: 330px;
+    position: relative;
+    overflow: hidden;
+    border: 5px solid #fffdf7;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 15px;
+    background: linear-gradient(
+        transparent,
+        rgba(20, 37, 29, 0.9)
+    );
+}
+
+.gallery-caption h3 {
+    color: #fff8e9;
+    font-size: 25px;
+}
+
+/* TRAVEL INFORMATION */
+
+.travel {
+    background-color: #f4efe2;
+}
+
+.travel-card {
+    background-color: #e8e0cf;
+    padding: 35px 25px;
+    text-align: center;
+    border-bottom: 3px solid #ae8f57;
+}
+
+.travel-icon {
+    font-size: 38px;
+    color: #ae8f57;
+    margin-bottom: 15px;
+}
+
+.travel-card h3 {
+    color: #1d342b;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.travel-card p {
+    font-size: 13px;
+    color: #696658;
+}
+
+/* TECHNOLOGY SECTION */
+
+.technology {
+    background-color: #e8e0cf;
+}
+
+.technology-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.technology-box {
+    background-color: #f9f6ed;
+    padding: 30px;
+    border-left: 4px solid #ae8f57;
+}
+
+.technology-box h3 {
+    color: #1d342b;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.technology-box p {
+    color: #696658;
+    font-size: 13px;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    text-align: center;
+    background-color: #1d342b;
+    padding: 95px 10%;
+    color: #f4efe2;
+}
+
+.contact h2 {
+    font-size: 58px;
+    margin-bottom: 20px;
+    color: #f4efe2;
+}
+
+.contact > p:not(.subtitle) {
+    color: #e8e0cf;
+    font-size: 15px;
+    margin: 0 auto 30px;
+    max-width: 600px;
+}
+
+.contact .btn:hover {
+    color: #f4efe2;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #172820;
+    text-align: center;
+    padding: 35px 15px;
+    color: #e8e0cf;
+    border-top: 2px solid #ae8f57;
+}
+
+footer h3 {
+    font-size: 29px;
+    color: #d8bd84;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    color: #b7ad98;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 4%;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 47px;
+    }
+
+    .hero-content > p:not(.subtitle) {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 35px;
+    }
+
+    .card-container,
+    .gallery-container,
+    .technology-content {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+    .gallery-item {
+        height: 280px;
+    }
+
+    .about-image img {
+        height: 270px;
+    }
+
+    .about-text h3 {
+        font-size: 27px;
+    }
+
+    .contact h2 {
+        font-size: 43px;
+    }
+}
